@@ -1,0 +1,6 @@
+imutils
+matplotlib
+numpy
+scikit_learn
+tensorflow
+opencv-python
